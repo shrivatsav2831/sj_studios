@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SJ STUDIO | Event Planner</title>
+<link rel="stylesheet" href="intro.css">
+</head>
+<body>
+
+<header>
+  <div class="header-content">
+    <div class="top-sj">SJ</div>
+    <div class="header-text">
+      <h1>SJ STUDIO</h1>
+      <p>CREATING UNFORGETTABLE EVENT EXPERIENCES</p>
+    </div>
+  </div>
+  <div class="hero-animation"></div>
+  <canvas id="headerSmoke"></canvas>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#events">Events</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Welcome to <strong>SJ STUDIO</strong> — a student event planning initiative bringing creative energy into every celebration.</p>
+  <p>We focus on concerts, college fests, and special gatherings with a personal touch.</p>
+  <p>Our team is built on friendship, passion, and love of performance — making every SJ STUDIO event special.</p>
+</section>
+
+<section id="events">
+  <h2>Upcoming Events</h2>
+  <div class="events">
+    <div class="event">
+      <h3>College Fest 2026</h3>
+      <p><strong>Date:</strong> March 15, 2026</p>
+      <p><strong>Venue:</strong> YMCA Grounds, Chennai</p>
+      <p>Vibrant evening with music, lights, and student performances.</p>
+      <button class="register-btn" data-event="College Fest 2026">Register Now</button>
+    </div>
+    <div class="event">
+      <h3>Acoustic Night</h3>
+      <p><strong>Date:</strong> April 10, 2026</p>
+      <p><strong>Venue:</strong> Ampa Skywalk Rooftop, Chennai</p>
+      <p>Unplugged melodies and soulful vibes under the stars.</p>
+      <button class="register-btn" data-event="Acoustic Night">Register Now</button>
+    </div>
+    <div class="event">
+      <h3>Open Mic & Art Fest</h3>
+      <p><strong>Date:</strong> May 22, 2026</p>
+      <p><strong>Venue:</strong> Thiruvanmiyur Beach Lawn, Chennai</p>
+      <p>Platform for music, poetry, and art lovers to showcase talent.</p>
+      <button class="register-btn" data-event="Open Mic & Art Fest">Register Now</button>
+    </div>
+    <div class="event">
+      <h3>Summer Music Fiesta</h3>
+      <p><strong>Date:</strong> June 18, 2026</p>
+      <p><strong>Venue:</strong> Phoenix Marketcity Event Arena, Chennai</p>
+      <p>Electrifying performances, DJ nights, and summer vibes.</p>
+      <button class="register-btn" data-event="Summer Music Fiesta">Register Now</button>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>Email: <a href="mailto:svtxz25@gmail.com">svtxz25@gmail.com</a></p>
+  <p>Instagram: <a href="https://instagram.com/shrixv.03" target="_blank">@shrixv.03</a></p>
+</section>
+
+<footer>
+  <p>© 2026 SJ STUDIO. Designed by SHRIVATSAV JAYAKUMAR.</p>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Register for Event</h2>
+    <form id="registrationForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required maxlength="10">
+<small id="phoneError" style="color:red; display:none;">Please enter a valid 10-digit phone number.</small>
+ required>
+      <label for="event">Event</label>
+      <input type="text" id="eventInput" name="event" readonly value="">
+
+      <label for="payment">Select Payment Method</label>
+      <select id="paymentMethod" required>
+        <option value="">--Select--</option>
+        <option value="Card">Card</option>
+        <option value="UPI">UPI</option>
+      </select>
+
+      <div id="cardFields" style="display:none;">
+        <label for="cardNumber">Card Number</label>
+        <input type="text" id="cardNumber" placeholder="XXXX XXXX XXXX XXXX">
+        <label for="expiry">Expiry Date</label>
+        <input type="text" id="expiry" placeholder="MM/YY">
+        <label for="cvv">CVV</label>
+        <input type="text" id="cvv" placeholder="XXX">
+      </div>
+
+      <div id="upiField" style="display:none;">
+        <label for="upiId">UPI ID</label>
+        <input type="text" id="upiId" placeholder="example@upi">
+      </div>
+
+      <button type="submit">Proceed Payment</button>
+    </form>
+    <p class="success-msg"></p>
+  </div>
+</div>
+
+<canvas id="confettiCanvas"></canvas>
+
+<script src="intro.js"></script>
+</body>
+</html>
